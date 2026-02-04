@@ -1,0 +1,481 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* Tipografía y colores base */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f3f3f3;
+}
+
+h1,
+h2 {
+  font-family: 'Komoda', serif;
+  color: #29363c;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  text-align: center;
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #29363c;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  font-size: 22px;
+  font-family: roboto;
+}
+
+/* Header y navegación */
+header {
+  position: fixed;
+  /* El menú queda fijo al hacer scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to right, #9ab999, #feceaa, #eadc89, #feceaa);
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 1000
+}
+
+header h1 {
+  color: #29363c;
+  font-size: 2.9rem;
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+}
+
+/* Navegación */
+nav a {
+  color: #29363c;
+  text-decoration: none;
+  margin: 0 2rem;
+  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+  transition: all 0.5s ease
+}
+
+/* Hover: cambia a rosa más suave con subrayado elegante */
+nav a:hover {
+  color: #eb4960;
+  border-bottom: 2px solid #eb4960;
+  padding-bottom: 3px;
+}
+.product-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 40px;
+  flex-wrap: nowrap; /* IMPORTANTE: evita que bajen a 2da línea */
+  transform: scale(1.10);
+}
+
+.product {
+  width: 220px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.product img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  
+  
+}
+
+
+.product h3 {
+  font-size: 16px;
+  margin: 10px 0;
+}
+ .description {
+    margin: 10px 0;
+    min-height: 60px;
+}
+
+.short-desc, .full-desc {
+    margin-bottom: 5px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.see-more {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.see-more:hover {
+    text-decoration: underline;
+}
+
+.product {
+    margin-bottom: 20px;
+}
+
+.price {
+  font-weight: bold;
+  color: rgb(255, 0, 76);
+  margin-bottom: 10px;
+}
+
+.btn {
+  background-color: rgb(105, 104, 104);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 9px;
+}
+
+
+.btn:hover {
+  background-color: #eb4960;
+}
+
+
+.original-price {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.discount-price {
+  color: #e53935;
+  font-weight: bold;
+  font-size: 1.3em;
+}
+
+.discount-badge {
+  background: #e53935;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+}
+
+.size-selector {
+  margin: 10px 0;
+}
+
+.size-option {
+  display: inline-block;
+  margin: 5px;
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.size-option.selected {
+  background: #333;
+  color: white;
+}
+
+.add-to-cart {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.add-to-cart:hover {
+  background: #555;
+}
+
+
+/* Footer */
+footer {
+  background: linear-gradient(to right, #9ab999, #feceaa, #eadc89, #feceaa);
+  color: #fff;
+  padding: 40px 20px;
+  margin-top: auto;
+  /* Para pegarlo al final de la página */
+}
+
+footer .footer-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+footer h3 {
+  color: #29363c;
+  margin-bottom: 15px;
+}
+
+footer p {
+  color: #29363c;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+footer a {
+  color: #29363c;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #29363c;
+}
+
+footer .social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+footer .social-icons a {
+  font-size: 22px;
+}
+
+footer .copy {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #bbb;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+}
+
+
+/* Contenedor de formulario + info */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+
+}
+
+/* Info de contacto */
+.info-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  max-width: 450px;
+  width: 100%;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.info-content h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.info-content p {
+  margin-bottom: 10px;
+  color: #555;
+  font-size: 15px;
+}
+
+/* Mapa */
+.map-container {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col h3 {
+  color: #29363c;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.footer-col p {
+  color: #29363c;
+  line-height: 1.5;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin: 0.5rem 0;
+}
+
+.footer-col ul li a {
+  color: #29363c;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #29363c;
+}
+
+/* Redes sociales */
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Colores oficiales */
+.social-links a.instagram {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%,
+      #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+.social-links a.facebook {
+  background: #1877f2;
+}
+
+.social-links a.whatsapp {
+  background: #25d366;
+}
+
+.social-links a:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Línea inferior */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.footer-bottom p {
+  color: #29363c;
+}
+
+/* Botón flotante de WhatsApp mejorado con tooltip */
+.whatsapp-float {
+  position: fixed;
+  width: 65px;
+  height: 65px;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: pulse 2s infinite;
+  text-decoration: none;
+  overflow: visible;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.15);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Animación tipo "latido" */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+  }
+
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 20px rgba(37, 211, 102, 0.);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  right: 75px;
+  /* Ajusta la posición horizontal */
+  bottom: 20px;
+  /* Alineado con el botón */
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+/* Flechita del tooltip */
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  margin-top: -6px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent transparent transparent rgba(0, 0, 0, 0.8);
+}
+
+/* Mostrar tooltip al pasar el mouse */
+.whatsapp-float:hover .tooltip {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Viajes Inolvidables</title>
+  <link rel="stylesheet" href="register.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<header>
+  <h1>ELA</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="nuevo.html">Nuevo</a>
+    <a href="complementarios.html">Complementarios</a>
+    <a href="contactanos.html">Contactanos</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+  </nav>
+</header>
+
+<body class="login-body">
+  <div class="login-container">
+    <h2>Crear cuenta</h2>
+    <form action="php/register.php" method="POST" class="login-form">
+      <input type="text" name="nombre" placeholder="Nombre completo" required>
+      <input type="email" name="correo" placeholder="Correo electrónico" required>
+      <input type="password" name="password" placeholder="Contraseña" required>
+      <button type="submit">Registrarse</button>
+      <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+    </form>
+  </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body.login-body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('img/moda.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(6px);
+}
+/* Header y navegación */
+header {
+  position: fixed;      /* El menú queda fijo al hacer scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to right, #9ab999, #feceaa, #eadc89, #feceaa);
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+z-index: 1000
+}
+
+header h1 {
+  color: #29363c;
+  font-size: 2.9rem;
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+}
+
+/* Navegación */
+nav a {
+  color: #29363c;
+  text-decoration: none;
+  margin: 0 2rem;
+  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+  transition: all 0.5s ease
+}
+
+/* Hover: cambia a rosa más suave con subrayado elegante */
+nav a:hover {
+  color: #eb4960;
+  border-bottom: 2px solid #eb4960;
+  padding-bottom:  3px;
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  backdrop-filter: blur(15px);
+  width: 320px;
+  animation: slideIn 1s ease;
+}
+
+.login-container h2 {
+  color: #eb4960;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #eb4960;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background-color: #009e8f;
+}
+
+.login-form p {
+  color: #fff;
+  margin-top: 15px;
+}
+
+.login-form a {
+  color: #00bfa6;
+  text-decoration: none;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0);}
+}
+
+
+
+

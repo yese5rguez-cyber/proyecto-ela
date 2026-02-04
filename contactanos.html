@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario - Contáctenos</title>
+    <link rel="stylesheet" href="contactenos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+      <header>
+    <h1>ELA</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="nuevo.html">Nuevo</a>
+      <a href="complementarios.html">Complementarios</a>
+      <a href="contactanos.html">Contactanos</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+<br><br><br>
+<br><br><br>
+    
+
+    <!-- ESPACIO PORQUE EL HEADER ES FIXED -->
+    <div style="height:140px;"></div>
+
+    <!-- CONTENEDOR FLEX LADO A LADO -->
+    <div class="contact-wrapper">
+
+        <!-- FORMULARIO -->
+        <div class="form-content">
+
+            <h2>Contáctenos</h2>
+
+            <p class="intro-text">
+                <strong>Suscríbete y recibe la información más fresca directamente en tu bandeja de entrada.</strong>
+            </p>
+
+            <form action="https://formsubmit.co/yese.rguez5@gmail.com" method="POST">
+
+                <label for="Nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="Correo electrónico">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <div class="checkbox-area">
+                    <input type="checkbox" id="acepto" name="acepto" required>
+                    <label for="acepto">Acepto enviar mi información.</label>
+                </div>
+
+                <div class="privacy-note">
+                    <p>Respetamos y protegemos sus datos personales.</p>
+                </div>
+
+                <button type="submit" class="btn">Enviar</button>
+
+        
+            </form>
+        </div>
+
+        <!-- MAPA -->
+        <div class="map-container">
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3975.3246635907303!2d-74.03738992635954!3d4.885191740033353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e40781ed29330e5%3A0xaf48274164aa1597!2sCentro%20Comercial%20Fontanar!5e0!3m2!1ses!2sco!4v1761080281461!5m2!1ses!2sco" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+
+    <br><br><br>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <!-- Columna 1 -->
+            <div class="footer-col">
+                <h3>Descubre ELA</h3>
+                  <li><a href="#Nuestra marca.html">Nuestra marca</a></li>
+                  <li><a href="#Nuestra tiendas.html">Nuestras tiendas</a></li>
+            </div>
+
+            <!-- Columna 2 -->
+            <div class="footer-col">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="#index.html">Inicio</a></li>
+                    <li><a href="#nuevo.html">Nuevo</a></li>
+                    <li><a href="#mejores precios.html">Mejores Precios</a></li>
+                    <li><a href="#Nosotros">Nosotros</a></li>
+                    <li><a href="contactenos.html">Contáctenos</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3 -->
+            <div class="footer-col">
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" class="instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" class="facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="https://wa.me/573001112233" target="_blank" class="whatsapp"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>ENVIO GRATIS por compras superiores a $200.00© 2025</p>
+        </div>
+    </footer>
+
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/573127862807" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="tooltip">¡Escríbenos en WhatsApp!</span>
+    </a>
+
+</body>
+
+</html>
